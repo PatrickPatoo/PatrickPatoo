@@ -1,4 +1,4 @@
-## # Hi, I'm Patrick
+## Hi, I'm Patrick
 
 I'm a software developer and IT enthusiast based in Kenya. I build web applications and practical digital solutions that address real-world challenges.
 
