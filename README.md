@@ -73,6 +73,7 @@ It supports service management, customer transactions, sales and income tracking
 
 - GitHub: [github.com/PatrickPatoo](https://github.com/PatrickPatoo)
 - Projects: [Explore My Repositories](https://github.com/PatrickPatoo?tab=repositories)
+- Email: patrickkiptoo199@gmail.com
 
 ---
 
