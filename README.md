@@ -20,7 +20,7 @@ I'm passionate about technology, problem-solving, and creating digital solutions
 `MySQL` · `SQLite`
 
 **Tools & Development**
-`Git` · `GitHub` · `Visual Studio Code` · `npm` · `Vercel` · `cPanel` 
+`Git` · `GitHub` · `VS Code` · `npm` · `Vercel` · `cPanel` 
 
 ---
 
@@ -53,10 +53,19 @@ The project focuses on fee tracking, payment recording, student account balances
 Tools Used: `PHP` `MySQL` `HTML5` `CSS3` `JavaScript`
 
 ---
+### Smartlink Cyber Café Management System
+
+A comprehensive web-based management system developed to digitize and streamline all cyber café operations. The platform centralizes service delivery, allowing the business to manage and process its services through a single system rather than relying on manual procedures.
+
+It supports service management, customer transactions, sales and income tracking, expense management, and business reporting. Designed to simplify daily workflows, improve service delivery, enhance record accuracy, and provide real-time visibility into business performance.
+
+**Tools Used:** `HTML5` `CSS3` `JavaScript` `PHP` `MySQL`
+
+---
 
 ## Profile Views
 
-![Profile Views](https://komarev.com/ghpvc/?username=PatrickPatoo&color=blue&style=flat)
+![Profile Views](https://komarev.com/ghpvc/?username=PatrickPatoo&color=blue&style=flat&label=Unique%20Visitors)
 
 ---
 
